@@ -35,4 +35,4 @@ Financial Health Analyzer demonstrates the ability to combine corporate finance 
 ![Data Input](2.FHA-Data_Input.png)
 
 ### Financial Indexes & Ratios
-![Financial Indexes & Ratios](3.FHA-Indexes.png)
+![Financial Indexes & Ratios](3.FHA-Ratios.png)
